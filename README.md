@@ -27,7 +27,7 @@
 
 ```mermaid
 flowchart TD
-    A[Чтение TIFF/JPEG] --> B{Изображение<br/>уже серое?}
+    A[Чтение TIFF/JPEG/PNG] --> B{Изображение<br/>уже серое?}
     B -- да --> G[Обычная яркость]
     B -- нет --> C[Поиск областей палитры<br/>по насыщенности]
     C --> D{Палитра<br/>похожа на jet?}
@@ -61,7 +61,7 @@ flowchart TD
 
 | Роль | Форматы |
 | --- | --- |
-| Вход | `.tif`, `.tiff`, `.jpg`, `.jpeg` |
+| Вход | `.tif`, `.tiff`, `.jpg`, `.jpeg`, `.png` |
 | Выход | `.png`, `.tif`, `.tiff`, `.jpg`, `.jpeg` (по умолчанию PNG) |
 
 Выход всегда 8-битный grayscale. TIFF с LZW-сжатием и многостраничные файлы
@@ -100,7 +100,7 @@ go install github.com/physicist2018/jet2gray/cmd/jet2gray@latest
 ## Использование
 
 ```sh
-jet2gray [флаги] input.(tif|tiff|jpg|jpeg) output.(png|tif|tiff|jpg|jpeg)
+jet2gray [флаги] input.(tif|tiff|jpg|jpeg|png) output.(png|tif|tiff|jpg|jpeg)
 ```
 
 Пример:

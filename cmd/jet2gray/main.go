@@ -45,7 +45,7 @@ func main() {
 	)
 
 	flag.Usage = func() {
-		fmt.Fprintf(flag.CommandLine.Output(), "использование: %s [флаги] input.(tif|tiff|jpg|jpeg) output.(png|tif|tiff|jpg|jpeg)\n\n", os.Args[0])
+		fmt.Fprintf(flag.CommandLine.Output(), "использование: %s [флаги] input.(tif|tiff|jpg|jpeg|png) output.(png|tif|tiff|jpg|jpeg)\n\n", os.Args[0])
 		flag.PrintDefaults()
 	}
 	flag.Parse()

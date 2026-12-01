@@ -57,7 +57,8 @@ func TestInputSupported(t *testing.T) {
 		"a.TIFF": true,
 		"a.jpg":  true,
 		"a.jpeg": true,
-		"a.png":  false,
+		"a.png":  true,
+		"a.PNG":  true,
 		"a.bmp":  false,
 		"noext":  false,
 	}

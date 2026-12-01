@@ -19,7 +19,7 @@ import (
 // InputSupported сообщает, поддерживается ли формат входного файла.
 func InputSupported(path string) bool {
 	switch strings.ToLower(filepath.Ext(path)) {
-	case ".tif", ".tiff", ".jpg", ".jpeg":
+	case ".tif", ".tiff", ".jpg", ".jpeg", ".png":
 		return true
 	}
 	return false
